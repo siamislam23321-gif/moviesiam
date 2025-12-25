@@ -1,0 +1,87 @@
+﻿<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Movie Drive</title>
+
+<style>
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial, sans-serif;
+    padding:20px;
+}
+h1{text-align:center;}
+.folder{
+    background:#1e293b;
+    padding:15px;
+    margin:10px 0;
+    border-radius:8px;
+    cursor:pointer;
+}
+.folder:hover{background:#334155;}
+.subfolder{
+    margin-left:20px;
+    display:none;
+}
+.link{
+    margin-left:40px;
+    margin-top:8px;
+}
+a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📂 siam</h1>
+
+<!-- Main Folder -->
+<div class="folder" onclick="toggle('f1')">
+    📁 MOVIE
+</div>
+
+<!-- Movie Folder -->
+<div class="subfolder" id="f1">
+
+    <div class="folder" onclick="toggle('m1')">
+        🎬 The Num
+    </div>
+
+    <div class="subfolder" id="m1">
+        <div class="link">
+            🔗 <a href="https://drive.google.com/file/d/1s5dYeXfk0m4PT9KDbeoX7xC9egfBqV5-/preview?usp=sharing" target="_blank">
+                ভিডিও দেখুন / ডাউনলোড
+            </a>
+        </div>
+    </div>
+	<meta name='viewport' content='width=device-width, initial-scale=1'/><!-- NEW MOVIE START -->
+<div class="folder" onclick="toggle('m2')">
+    🎬 দুই ষ
+</div>
+
+<div class="subfolder" id="m2">
+    <div class="link">
+        🔗 <a href="https://drive.google.com/file/d/1e6tUTrjyB0HNRCiUKyUpoav2XuwDZ6kS/preview?usp=sharing" target="_blank">
+            ভিডিও দেখুন / ডাউনলোড
+        </a>
+    </div>
+</div>
+<!-- NEW MOVIE END -->
+
+</div>
+
+<script>
+function toggle(id){
+    let el = document.getElementById(id);
+    el.style.display =
+      (el.style.display === "" || el.style.display === "none")
+      ? "block" : "none";
+}
+</script>
+
+</body>
+</html>
